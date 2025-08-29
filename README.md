@@ -1,1 +1,1 @@
-# Government-Document-Structure-Extraction-for-Guangdong-Province
+# Government-Document-Structure-Extraction-for-GD-Province
